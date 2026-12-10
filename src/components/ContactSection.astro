@@ -1,0 +1,73 @@
+---
+const whatsappMessage = encodeURIComponent(
+  "Hola, me gustaría agendar una visita privada para conocer sus propiedades disponibles."
+);
+const whatsappUrl = `https://wa.me/51999999999?text=${whatsappMessage}`;
+
+const contactDetails = [
+  {
+    label: "Oficina",
+    value: "Av. El Bosque 420, Piso 8 · San Isidro",
+  },
+  {
+    label: "Horario",
+    value: "Lunes a Sábado · 09:00 – 19:00",
+  },
+  {
+    label: "Teléfono",
+    value: "+51 1 422 8900 · +51 999 999 999",
+  },
+  {
+    label: "Correo",
+    value: "contacto@aurearesidencias.com",
+  },
+];
+---
+
+<section id="contacto" class="py-24 md:py-32 bg-bone">
+  <div class="max-w-[1400px] mx-auto px-6 md:px-12">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+      <!-- Izquierda: Invitación directa -->
+      <div class="lg:col-span-6">
+        <p class="text-[11px] uppercase tracking-[0.22em] text-stone mb-4">
+          03 / CONTACTO PRIVADO
+        </p>
+        <h2 class="font-display text-3xl md:text-5xl font-light tracking-tight text-charcoal leading-[1.08]">
+          Agende una visita privada.
+        </h2>
+        <p class="mt-5 text-stone text-base leading-relaxed max-w-md">
+          Coordinamos recorridos personalizados y reuniones confidenciales con nuestro equipo de asesores patrimoniales.
+        </p>
+        <div class="mt-8">
+          <a
+            href={whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-3 rounded-full bg-charcoal text-white px-7 py-3.5 text-xs uppercase tracking-widest transition-colors duration-300 hover:bg-bronze"
+          >
+            <span>Escribir por WhatsApp</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Derecha: Datos de oficina con líneas divisoras finas -->
+      <div class="lg:col-span-6">
+        <div class="border-t border-black/10">
+          {
+            contactDetails.map((item) => (
+              <div class="border-b border-black/10 py-4 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 sm:gap-6">
+                <span class="text-xs uppercase tracking-[0.16em] text-stone">
+                  {item.label}
+                </span>
+                <span class="text-sm text-charcoal font-normal">
+                  {item.value}
+                </span>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

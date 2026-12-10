@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pure: #FFFFFF;
+  --color-cream: #F5F3EF;
+  --color-ink: #1C1B19;
+  --color-taupe: #9E9386;
+
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FFFFFF;
+    color: #1C1B19;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}

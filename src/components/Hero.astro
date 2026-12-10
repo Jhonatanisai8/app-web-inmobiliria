@@ -1,0 +1,61 @@
+---
+const heroImage =
+  "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=85";
+---
+
+<section class="relative h-screen min-h-[680px] w-full overflow-hidden bg-charcoal">
+  <video
+    src="/video-hero.mp4"
+    poster={heroImage}
+    autoplay
+    muted
+    loop
+    playsinline
+    class="absolute inset-0 h-full w-full object-cover object-center"
+  ></video>
+
+  <!-- Degradado sutil solo en las zonas de texto para asegurar legibilidad -->
+  <div
+    class="absolute inset-0 bg-gradient-to-t from-black/65 via-black/15 to-black/35 pointer-events-none"
+    aria-hidden="true"
+  ></div>
+
+  <div class="relative z-10 max-w-[1400px] mx-auto h-full px-6 md:px-12 pb-12 md:pb-16 flex flex-col justify-end">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+      <div class="max-w-3xl">
+        <h1 class="font-display text-white text-6xl md:text-8xl font-light tracking-tight leading-[0.95]">
+          Arquitectura<br />que perdura.
+        </h1>
+        <p class="mt-6 text-white/85 text-base md:text-lg font-light tracking-wide max-w-xl">
+          Residencias de autor diseñadas para habitar la luz, el silencio y la proporción.
+        </p>
+        <div class="mt-8">
+          <a
+            href="#propiedades"
+            class="inline-block rounded-full bg-white text-charcoal px-6 py-3 text-xs font-medium uppercase tracking-widest transition-all duration-300 hover:bg-sand"
+          >
+            Explorar Colección
+          </a>
+        </div>
+      </div>
+
+      <!-- Tarjeta flotante minimalista -->
+      <a
+        href="#nosotros"
+        class="group self-start md:self-end bg-white text-charcoal p-5 rounded-xl max-w-[260px] transition-transform duration-300 hover:-translate-y-1"
+      >
+        <div class="flex items-start justify-between gap-4">
+          <p class="text-sm font-normal leading-snug text-charcoal">
+            <span class="font-medium">+250 Familias</span> ya disfrutan su nuevo hogar
+          </p>
+          <span
+            class="text-base leading-none text-bronze transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+            aria-hidden="true"
+          >
+            ↗
+          </span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>

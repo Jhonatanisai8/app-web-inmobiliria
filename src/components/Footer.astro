@@ -1,0 +1,50 @@
+---
+const currentYear = new Date().getFullYear();
+---
+
+<footer id="nosotros" class="bg-pure py-12 md:py-16">
+  <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+    <div>
+      <a
+        href="#"
+        class="text-base font-semibold uppercase tracking-[0.2em] text-ink"
+      >
+        1998
+      </a>
+      <p class="mt-2 text-sm text-taupe">
+        Av. El Bosque 420, San Isidro · +51 999 999 999
+      </p>
+    </div>
+
+    <nav aria-label="Navegación de pie de página" class="flex flex-wrap items-center gap-6">
+      <a
+        href="#"
+        class="text-sm text-ink/70 hover:text-ink transition-colors duration-200"
+      >
+        Inicio
+      </a>
+      <a
+        href="#propiedades"
+        class="text-sm text-ink/70 hover:text-ink transition-colors duration-200"
+      >
+        Propiedades
+      </a>
+      <a
+        href="#proyectos"
+        class="text-sm text-ink/70 hover:text-ink transition-colors duration-200"
+      >
+        Proyectos
+      </a>
+      <a
+        href="#contacto"
+        class="text-sm text-ink/70 hover:text-ink transition-colors duration-200"
+      >
+        Contacto
+      </a>
+    </nav>
+
+    <p class="text-xs text-taupe">
+      © {currentYear} 1998 Residencias. Todos los derechos reservados.
+    </p>
+  </div>
+</footer>

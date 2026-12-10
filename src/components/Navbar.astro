@@ -1,0 +1,40 @@
+---
+const navLinks = [
+  { label: "Inicio", href: "#" },
+  { label: "Propiedades", href: "#propiedades" },
+  { label: "Proyectos", href: "#proyectos" },
+  { label: "Nosotros", href: "#nosotros" },
+  { label: "Contacto", href: "#contacto" },
+];
+---
+
+<header class="bg-pure py-6">
+  <div class="max-w-7xl mx-auto px-6 flex items-center justify-between gap-6">
+    <a
+      href="#"
+      class="text-base md:text-lg font-semibold uppercase tracking-[0.2em] text-ink"
+    >
+      1998
+    </a>
+
+    <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-8">
+      {
+        navLinks.map((link) => (
+          <a
+            href={link.href}
+            class="text-sm font-normal text-ink/70 hover:text-ink transition-colors duration-200"
+          >
+            {link.label}
+          </a>
+        ))
+      }
+    </nav>
+
+    <a
+      href="#contacto"
+      class="bg-ink text-white px-6 py-2.5 rounded-lg text-sm font-medium transition-opacity duration-200 hover:opacity-90"
+    >
+      Cotizar
+    </a>
+  </div>
+</header>

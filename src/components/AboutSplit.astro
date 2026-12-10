@@ -1,0 +1,92 @@
+---
+const interiorImage =
+  "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85";
+
+const pillars = [
+  {
+    title: "Respaldo Legal",
+    detail: "Títulos saneados y auditoría registral previa en cada operación.",
+  },
+  {
+    title: "Diseño de Autor",
+    detail: "Colaboración directa con estudios de arquitectura contemporánea.",
+  },
+  {
+    title: "Gestión Privada",
+    detail: "Acompañamiento confidencial desde la visita hasta la escritura.",
+  },
+];
+---
+
+<section id="nosotros" class="py-24 md:py-32 bg-sand/60">
+  <div class="max-w-[1400px] mx-auto px-6 md:px-12">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      <!-- Columna Izquierda -->
+      <div class="lg:col-span-6 flex flex-col">
+        <p class="text-[11px] uppercase tracking-[0.22em] text-stone mb-4">
+          02 / NUESTRO ENFOQUE
+        </p>
+        <h2 class="font-display text-3xl md:text-5xl font-light tracking-tight text-charcoal leading-[1.08]">
+          Curaduría inmobiliaria con rigor arquitectónico y certeza jurídica.
+        </h2>
+        <p class="mt-6 text-stone text-base leading-relaxed max-w-xl">
+          Cada propiedad en nuestro portafolio pasa por una evaluación técnica, estética y legal exhaustiva. Priorizamos materiales nobles, orientación solar óptima y documentación impecable para proteger su patrimonio.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-6">
+          <a
+            href="#propiedades"
+            class="inline-flex items-center gap-2 rounded-full bg-charcoal text-white px-6 py-3 text-xs uppercase tracking-widest transition-colors duration-300 hover:bg-bronze"
+          >
+            <span>Explorar Proyectos</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a
+            href="#contacto"
+            class="text-xs uppercase tracking-[0.18em] text-charcoal border-b border-charcoal/30 pb-1 transition-colors duration-300 hover:border-charcoal"
+          >
+            Asesoría Personalizada
+          </a>
+        </div>
+
+        <!-- 3 Pilares discretos al pie -->
+        <div class="mt-14 pt-8 border-t border-black/10 grid grid-cols-1 sm:grid-cols-3 gap-6">
+          {
+            pillars.map((pillar) => (
+              <div class="border-t border-black/10 pt-4 sm:border-t-0 sm:pt-0">
+                <h3 class="font-display text-sm font-medium text-charcoal">
+                  {pillar.title}
+                </h3>
+                <p class="mt-1.5 text-xs leading-relaxed text-stone">
+                  {pillar.detail}
+                </p>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+
+      <!-- Columna Derecha -->
+      <div class="lg:col-span-6 relative">
+        <div class="overflow-hidden rounded-2xl bg-sand aspect-[4/5]">
+          <img
+            src={interiorImage}
+            alt="Interiorismo minimalista con mobiliario en tonos neutros y luz natural"
+            class="h-full w-full object-cover"
+            loading="lazy"
+          />
+        </div>
+
+        <!-- Tarjeta flotante discreta superpuesta -->
+        <div class="mt-4 sm:mt-0 sm:absolute sm:bottom-6 sm:left-6 bg-bone/95 backdrop-blur-sm text-charcoal px-5 py-4 rounded-xl border border-black/5">
+          <p class="text-[11px] uppercase tracking-[0.18em] text-stone">
+            Disponibilidad
+          </p>
+          <p class="mt-1 text-sm font-medium text-charcoal">
+            Entrega Inmediata · Financiamiento Directo
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
